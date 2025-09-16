@@ -29,7 +29,7 @@ Here you’ll find everything related to our projects, development practices, an
 
 - [Main Website](https://stoonproduction.com)  
 - [Legacy Version (JS)](https://stoonproduction-js.com)  
-- [GitHub Repo](https://github.com/<your-username>/<your-repo>)  
+- [GitHub Repo](https://github.com/dissojak/StoonProd)  
 
 ---
 
